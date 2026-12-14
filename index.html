@@ -13,10 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Radio Vish Booster</title>
 <meta name="description" content="Radio Vishbooster in DJ K-Boost - več kot 25 let izkušenj z ustvarjanjem nepozabne atmosfere na Štajerskem in v Prekmurju. Poslušaj online radio 24/7 v živo ali rezerviraj DJ-ja!" />
-<meta name="keywords" content="Radio Vishbooster, DJ K-Boost, Magic 4 DJ Team, spletni radio, DJ za poroke, Štajerska, Prekmurje, glasbene želje, najboljša glasba" />
-<meta name="author" content="Boris - MAGIC 4 DJ TEAM" />
+<meta name="keywords" content="Radio Vishbooster, DJ K-Boost, spletni radio, DJ za poroke, Štajerska, Prekmurje, glasbene želje, najboljša glasba" />
+<meta name="author" content="Boris - DJ K-Boost" />
 <meta property="og:url" content="https://www.radiowishbooster.com" />
-<meta property="og:title" content="Radio Vishbooster & DJ Team Magic 4 | Kjer glasba oživi" />
+<meta property="og:title" content="Radio Vishbooster & DJ K-Boost | Kjer glasba oživi" />
 <meta property="og:description" content="Pridruži se najboljši zabavi! Poslušaj Radio Vishbooster 24/7 ali rezerviraj DJ-ja za tvoj naslednji dogodek." />
 <meta property="og:image" content="https://www.radiowishbooster.com/star.png" /> 
 <meta property="og:type" content="website" />
@@ -284,7 +284,7 @@
       justify-content: center;
       gap: 15px;
       flex-wrap: wrap;
-      margin-bottom: 25px; 
+      margin-bottom: 10px; 
   }
   .time-box {
       background: rgba(25, 10, 45, 0.8);
@@ -312,22 +312,6 @@
       text-transform: uppercase;
       margin-top: 8px;
       letter-spacing: 1px;
-  }
-  /* STIL ZA PLAKAT V ODŠTEVALNIKU */
-  .event-poster {
-      max-width: 100%;
-      max-height: 600px;
-      width: auto;
-      height: auto;
-      border-radius: 15px;
-      border: 2px solid #bc13fe;
-      box-shadow: 0 0 20px rgba(188, 19, 254, 0.5);
-      margin-top: 15px;
-      cursor: pointer;
-      transition: transform 0.3s ease;
-  }
-  .event-poster:hover {
-      transform: scale(1.02);
   }
 
   /* Navigation buttons */
@@ -611,17 +595,18 @@
       text-shadow: 0 0 8px rgba(0, 212, 255, 0.7); 
   }
   .dj-team-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
+      display: flex;
+      justify-content: center;
       margin: 25px 0 30px 0;
   }
   .dj-member-card {
       background: rgba(25, 10, 45, 0.6);
       border: 1px dashed #bc13fe;
       border-radius: 14px;
-      padding: 12px;
+      padding: 15px;
       text-align: center;
+      max-width: 280px;
+      width: 100%;
       transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
   .dj-member-card:hover {
@@ -632,7 +617,7 @@
   .dj-member-card h4 {
       color: #00d4ff;
       margin: 0 0 10px 0;
-      font-size: 1.05rem;
+      font-size: 1.15rem;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: 1px;
@@ -640,22 +625,12 @@
   }
   .dj-member-card img {
       width: 100%;
-      height: 210px;
+      height: 260px;
       object-fit: cover;
       border-radius: 10px;
       border: 2px solid #8a2be2;
       cursor: pointer;
       display: block;
-  }
-  @media(max-width: 768px) {
-      .dj-team-grid {
-          grid-template-columns: repeat(2, 1fr);
-      }
-  }
-  @media(max-width: 480px) {
-      .dj-team-grid {
-          grid-template-columns: 1fr;
-      }
   }
   .service-grid {
       display: flex;
@@ -985,7 +960,7 @@
   <div class="btn-wrapper">
     <button class="btn btn-about" onclick="openModal('about-modal')"><i class="fas fa-fire"></i> KDO SMO?</button>
     <p class="btn-hint" style="color: #00d4ff; opacity: 0.9;">
-        Več o naši ekipi in storitvah.
+        Več o meni in mojih storitvah.
     </p>
   </div>
   
@@ -1020,9 +995,6 @@
       <button id="bookingBtn" class="btn btn-booking" onclick="showPhone()"><i class="fas fa-calendar-check"></i> BOOKING</button>
       <div id="phoneLinksBox" class="booking-phones-list">
           <a href="tel:041772470" class="phone-link"><span class="dj-label">DJ K-Boost:</span> <span>041 772 470</span></a>
-          <a href="tel:040772470" class="phone-link"><span class="dj-label">DJ Marex:</span> <span>040 / 772 - 470</span></a>
-          <a href="tel:051341026" class="phone-link"><span class="dj-label">DJ Matjaž:</span> <span>051 / 341 - 026</span></a>
-          <a href="tel:041442168" class="phone-link"><span class="dj-label">DJ Georgio Dee:</span> <span>041 / 442 - 168</span></a>
       </div>
       <p class="btn-hint" style="color: #25d366; opacity: 0.9;">
           Rezerviraj DJ-ja za tvoj dogodek!
@@ -1036,31 +1008,19 @@
 <div id="about-modal" class="modal-content-box">
     <span class="close-modal-btn" onclick="closeAllModals()"><i class="fas fa-times-circle"></i></span>
     <div style="text-align:center;">
-        <h2 style="margin:0; font-size: 2.8rem; text-shadow: 0 0 15px #8a2be2; font-weight: 900;">DJ TEAM MAGIC 4</h2>
+        <h2 style="margin:0; font-size: 2.8rem; text-shadow: 0 0 15px #8a2be2; font-weight: 900;">DJ K-BOOST</h2>
         <p style="color:#00d4ff; font-weight: bold; text-transform: uppercase; letter-spacing: 5px;">Kjer glasba oživi</p>
     </div>
     
     <div style="text-align:center; max-width:900px; margin:20px auto; line-height: 1.6;">
-        <p style="color: #ffffff; font-weight: 700;">Smo <span class="about-highlight">MAGIC 4 DJ TEAM</span>, ki že več kot <span class="about-highlight">25 let</span> premika meje zabave na terenu na <span class="text-blue-noglow">Štajerskem</span> in <span class="text-blue-noglow">Prekmurju</span>. Naše poslanstvo ni zgolj predvajanje glasbe, temveč ustvarjanje <span class="text-blue-noglow">nepozabne</span> <span class="text-blue-noglow">atmosfere</span>, ki se je boste spominjali <span class="text-blue-noglow">celo</span> <span class="text-blue-noglow">življenje</span>.</p>
-        <p style="margin-top: 15px; color: #ffffff; font-weight: 700;">Z vrhunsko opremo, profesionalnim pristopom in občutkom za publiko poskrbimo, da vsak dogodek postane legenda. Od romantičnih začetkov na porokah do nore energije na obletnicah – <span class="about-highlight">mi smo tisti, ki držimo ritem do jutranjih ur!</span></p>
+        <p style="color: #ffffff; font-weight: 700;">Sem <span class="about-highlight">DJ K-BOOST</span>, ki že več kot <span class="about-highlight">25 let</span> premika meje zabave na terenu na <span class="text-blue-noglow">Štajerskem</span> in v <span class="text-blue-noglow">Prekmurju</span>. Moje poslanstvo ni zgolj predvajanje glasbe, temveč ustvarjanje <span class="text-blue-noglow">nepozabne</span> <span class="text-blue-noglow">atmosfere</span>, ki se je boste spominjali <span class="text-blue-noglow">celo</span> <span class="text-blue-noglow">življenje</span>.</p>
+        <p style="margin-top: 15px; color: #ffffff; font-weight: 700;">Z vrhunsko opremo, profesionalnim pristopom in občutkom za publiko poskrbim, da vsak dogodek postane legenda. Od romantičnih začetkov na porokah do nore energije na obletnicah – <span class="about-highlight">jaz sem tisti, ki drži ritem do jutranjih ur!</span></p>
         
-        <!-- SLIKE 4 DJ-JEV -->
+        <!-- SLIKA DJ K-BOOSTA -->
         <div class="dj-team-grid">
             <div class="dj-member-card">
                 <h4>Dj K-Boost</h4>
                 <img src="dj_kboost.jpg" alt="Dj K-Boost" onclick="openLightbox(this.src)" loading="lazy">
-            </div>
-            <div class="dj-member-card">
-                <h4>Dj Georgio Dee</h4>
-                <img src="dj_georgio.jpg" alt="Dj Georgio Dee" onclick="openLightbox(this.src)" loading="lazy">
-            </div>
-            <div class="dj-member-card">
-                <h4>Dj Matjaž</h4>
-                <img src="dj_matjaz.jpg" alt="Dj Matjaž" onclick="openLightbox(this.src)" loading="lazy">
-            </div>
-            <div class="dj-member-card">
-                <h4>Dj Marex</h4>
-                <img src="dj_marex.jpg" alt="Dj Marex" onclick="openLightbox(this.src)" loading="lazy">
             </div>
         </div>
 
@@ -1088,23 +1048,11 @@
     </div>
     
     <div class="shows-grid">
-      <!-- PONEDELJEK: YUGO ROCK ZABAVA -->
+        <!-- TOREK: DOMAČI MEH -->
         <div class="show-card">
-            <img src="Yugo Rock Zabava_2.png" alt="Yugo Rock Zabava" loading="lazy">
-            <h4>🎸 YUGO ROCK ZABAVA 🎸</h4>
-            <p>Pripravite se na nepozabno zvočno popotovanje v zlato dobo kitarskih ritmov in legendarnih napevov! Vsak <span class="text-blue-noglow">PONEDELJEK</span> med <span class="text-blue-noglow">20.</span> in <span class="text-blue-noglow">22.</span> uro vas na Radiu Wish Booster popeljemo naravnost v srce največjih rockovskih zgodb s prostora bivše države. Oddaja <span class="text-blue-noglow">YUGO ROCK ZABAVA</span> prinaša tiste prave, pristne komplete domačega rocka, ki so zaznamovali generacije!</p>
-        </div>
-
-      <div class="show-card">
-            <img src="domaci_meh.png" alt="Domači Meh" class="show-card-img-large" loading="lazy"> <h4>🪗 DOMAČI MEH 🪗</h4>
+            <img src="domaci_meh.png" alt="Domači Meh" class="show-card-img-large" loading="lazy"> 
+            <h4>🪗 DOMAČI MEH 🪗</h4>
             <p>Pripravi se na pravo domačo zabavo! Oddaja <span class="text-blue-noglow">DOMAČI MEH</span> prinaša torkovo dobro voljo in zvoke harmonike naravnost v tvoj dom. Vsak <span class="text-blue-noglow">TOREK</span> med <span class="text-blue-noglow">20.</span> in <span class="text-blue-noglow">22.</span> uro na Radiu Vish Booster vrtimo najboljše domače viže, polke in valčke. Pošlji svojo glasbeno željo, stisni se k zvočniku in zapoj z nami, saj je torek rezerviran za harmoniko!</p>
-        </div>
-
-        <!-- SREDA: BALKAN ZABAVA -->
-        <div class="show-card">
-            <img src="balkan.png" alt="Balkan Zabava" loading="lazy">
-            <h4>🎶 BALKAN ZABAVA 🎶</h4>
-            <p>Sredin večer je rezerviran za temperament in vročo kri! V oddaji <span class="text-blue-noglow">BALKAN ZABAVA</span> vsako <span class="text-blue-noglow">SREDO</span> med <span class="text-blue-noglow">20.</span> in <span class="text-blue-noglow">22.</span> uro vrtimo največje balkanske hite, ki te ne pustijo pri miru. Od starih legend do najnovejših uspešnic, ki tresejo klube – pošlji glasbeno željo, prepevaj na ves glas in zapleši z nami v ritmih Balkana!</p>
         </div>
 
         <!-- ČETRTEK: BOUNCE & DONK PARTY -->
@@ -1114,13 +1062,7 @@
             <p>Pripravite se na noč neizprosne energije, udarnih basov in nepozabnih melodij! Bounce & Donk Night prinaša zvok britanskega podzemlja, hard dance in hard bounce naravnost na domače plesišče. Pozabite na zadržke – to je večer za ljubitelje hitrih BPM-ov, ikoničnih donk bas linij, evforičnih vokalov in surove rave nostalgije, prepletene s svežo sodobno produkcijo.</p>
         </div>
 
-        <!-- PETEK: VEČER ELEKTRONSKE GLASBE -->
-        <div class="show-card">
-            <img src="elektronska.png" alt="Večer Elektronske Glasbe" loading="lazy">
-            <h4>⚡ ELEKTRONSKI VEČER ⚡</h4>
-            <p>Popoln uvod v nor vikend se začne tukaj! Vsak <span class="text-blue-noglow">PETEK</span> med <span class="text-blue-noglow">20.</span> in <span class="text-blue-noglow">22.</span> uro se Radio Vish Booster prelevi v tvoj najljubši virtualni klub. <span class="text-blue-noglow">VEČER ELEKTRONSKE GLASBE</span> prinaša vrhunske EDM, house in techno ritme. Ogrej se za petkovo noč z udarnimi beati in vibracijami, ki poskrbijo za pravo klubsko atmosfero!</p>
-        </div>
-
+        <!-- NEDELJA: NEDELJSKI VEČER -->
         <div class="show-card">
             <img src="slika3.png" alt="Nedeljski Večer" loading="lazy">
             <h4>♥️ NEDELJSKI ꨄ︎ VEČER ♥️</h4>
@@ -1138,21 +1080,6 @@
     </div>
     
     <div class="schedule-container">
-        <!-- Ponedeljek -->
-        <div class="schedule-day" data-day="1">
-            <h4 class="day-title">Ponedeljek</h4>
-            <div class="show-row" data-start="20" data-end="22">
-                <div class="show-details">
-                    <img src="Yugo Rock Zabava_2.png" alt="Yugo Rock Zabava" class="schedule-img" loading="lazy">
-                    <div class="show-info">
-                        <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">🎸 YUGO ROCK ZABAVA 🎸 <span class="dj-name-highlight">- DJ MAREX</span></span>
-                    </div>
-                </div>
-                <span class="show-badge badge-live">V ŽIVO!</span>
-            </div>
-        </div>
-
         <!-- Torek -->
         <div class="schedule-day" data-day="2">
             <h4 class="day-title">Torek</h4>
@@ -1161,22 +1088,7 @@
                     <img src="domaci_meh.png" alt="Domači Meh" class="schedule-img" loading="lazy">
                     <div class="show-info">
                         <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">🪗 DOMAČI MEH 🪗 <span class="dj-name-highlight">- DJ MATJAŽ</span></span>
-                    </div>
-                </div>
-                <span class="show-badge badge-live">V ŽIVO!</span>
-            </div>
-        </div>
-
-        <!-- Sreda -->
-        <div class="schedule-day" data-day="3">
-            <h4 class="day-title">Sreda</h4>
-            <div class="show-row" data-start="20" data-end="22">
-                <div class="show-details">
-                    <img src="balkan.png" alt="Balkan Zabava" class="schedule-img" loading="lazy">
-                    <div class="show-info">
-                        <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">🎶 BALKAN ZABAVA 🎶 <span class="dj-name-highlight">- DJ MAREX</span></span>
+                        <span class="show-name">🪗 DOMAČI MEH 🪗</span>
                     </div>
                 </div>
                 <span class="show-badge badge-live">V ŽIVO!</span>
@@ -1191,7 +1103,7 @@
                     <img src="bounce_logo.png" alt="Bounce & Donk Party" class="schedule-img" loading="lazy">
                     <div class="show-info">
                         <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">🔊 BOUNCE & DONK PARTY 🔊 <span class="dj-name-highlight">- DJ K-BOOST</span></span>
+                        <span class="show-name">🔊 BOUNCE & DONK PARTY 🔊</span>
                     </div>
                 </div>
                 <span class="show-badge badge-live">V ŽIVO!</span>
@@ -1201,16 +1113,6 @@
         <!-- Petek -->
         <div class="schedule-day" data-day="5">
             <h4 class="day-title">Petek</h4>
-            <div class="show-row" data-start="20" data-end="22">
-                <div class="show-details">
-                    <img src="elektronska.png" alt="Večer Elektronske Glasbe" class="schedule-img" loading="lazy">
-                    <div class="show-info">
-                        <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">⚡ ELEKTRONSKI VEČER ⚡ <span class="dj-name-highlight">- DJ GEORGIO DEE</span></span>
-                    </div>
-                </div>
-                <span class="show-badge badge-live">V ŽIVO!</span>
-            </div>
             <div class="show-row" data-start="22" data-end="6">
                 <div class="show-details">
                     <img src="slika5.png" alt="Weekend Party Mix" class="schedule-img" loading="lazy">
@@ -1244,7 +1146,7 @@
                     <img src="slika3.png" alt="Nedeljski Večer" class="schedule-img" loading="lazy">
                     <div class="show-info">
                         <span class="show-time time-live"><i class="far fa-clock"></i> 20:00 - 22:00</span>
-                        <span class="show-name">♥️ NEDELJSKI ꨄ︎ VEČER ♥️ <span class="dj-name-highlight">- DJ K-BOOST</span></span>
+                        <span class="show-name">♥️ NEDELJSKI ꨄ︎ VEČER ♥️</span>
                     </div>
                 </div>
                 <span class="show-badge badge-live">V ŽIVO!</span>
@@ -1292,7 +1194,7 @@
         </div>
    </div>
 
-   <!-- ODŠTEVALNIK DO 1. ROJSTNEGA DNE IN SLIKA (SILVESTROVANJE) -->
+   <!-- ODŠTEVALNIK DO 1. ROJSTNEGA DNE (SILVESTROVANJE) -->
    <div class="countdown-container full-width-box" style="margin-top: 30px; margin-bottom: 0;">
         <h2 class="countdown-title"><i class="fas fa-glass-cheers" style="color: #00d4ff;"></i> Odštevamo do novega leta & 1. rojstnega dne radija!</h2>
         <div id="birthday-countdown" class="countdown-timer">
@@ -1313,8 +1215,6 @@
                 <span class="label">Sek</span>
             </div>
         </div>
-        
-        <img src="SILVESTROVO.jpg" alt="Silvestrovanje" class="event-poster" onclick="openLightbox(this.src)" loading="lazy">
    </div>
 
    <div class="purple-frame full-width-box" style="margin-bottom: 0; text-align: center;">
@@ -1468,21 +1368,6 @@
          </div>
       </div>
 
-    <!-- SPREMENJEN SEKTOR: NAŠA EKIPA -->
-    <div class="purple-frame full-width-box" style="margin-bottom: 0; text-align: center;">
-        <h3><i class="fas fa-users" style="color: #ff00ff; text-shadow: 0 0 10px #ff00ff;"></i> NAŠA EKIPA</h3>
-        
-        <!-- NOVA SLIKA IN IMENA DJ-jev -->
-        <h4 style="color: #00d4ff; font-size: 1.5rem; margin: 25px 0 15px 0; text-transform: uppercase; font-weight: 900; letter-spacing: 2px; text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);">
-            Dj MATJAŽ, DJ MAREX, DJ K-BOOST, GEORGIO DEE
-        </h4>
-        <img src="ekipa_djev.jpg" alt="Ekipa DJ-jev" style="max-width: 100%; height: auto; border-radius: 12px; border: 2px dashed #bc13fe; box-shadow: 0 0 25px rgba(188, 19, 254, 0.3); margin-bottom: 40px; cursor: pointer; transition: transform 0.3s ease;" onclick="openLightbox(this.src)" onmouseover="this.style.transform='scale(1.02)'" onmouseout="this.style.transform='scale(1)'" loading="lazy">
-        
-        <!-- Obstoječa ekipa moderatorjev -->
-        <h4 style="color: #ff00ff; font-size: 1.4rem; margin: 0 0 15px 0; text-transform: uppercase; font-weight: 900; letter-spacing: 2px;">Moderatorji</h4>
-        <img src="moderatorji.png" alt="Ekipa K-Boost Moderatorji" style="max-width: 100%; height: auto; border-radius: 12px; border: 2px dashed #bc13fe; box-shadow: 0 0 25px rgba(188, 19, 254, 0.3); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.01)'" onmouseout="this.style.transform='scale(1)'">
-    </div>
-
    <div class="purple-frame full-width-box" style="margin-bottom: 0; text-align: center;">
         
         <h3 style="justify-content: center; color: #ff00ff; text-shadow: 0 0 10px #ff00ff; font-size: 2.2rem; margin-top: 0; text-transform: uppercase;">
@@ -1605,7 +1490,7 @@
 
   <div class="footer-legal" style="margin-top: 25px; padding: 0 15px;">
     <p style="font-size: 1.15rem; color: #ddd; line-height: 1.8; max-width: 1000px; margin: 0 auto;">
-        Wish Booster Radio je ljubiteljski, nekomercialni in testni projekt ekipe MAGIC 4 DJ TEAM. Spletno mesto je namenjeno izključno promociji glasbene dejavnosti in preizkušanju interaktivnih vsebin.<br><br>
+        Wish Booster Radio je ljubiteljski, nekomercialni in testni projekt. Spletno mesto je namenjeno izključno promociji glasbene dejavnosti in preizkušanju interaktivnih vsebin.<br><br>
         Vse avtorske pravice so last njihovih lastnikov. &copy; 2025-2026.<br>
         Vse pravice pridržane.
     </p>
@@ -1676,8 +1561,8 @@ function showServiceDesc(service) {
     const text = document.getElementById('service-text');
     
     const descriptions = {
-        'poroke': { title: 'Nepozabne Poroke', text: 'Vaš dan. Vajina glasba - moja strast. Ustvaril bom vzdušje, ki poveže vse generacije in napolni plesišče z energiijo. Z mano bo vajina poročna zabava dogodek, poln veselja in nepozabnih spominov. Pripravljeni na ples do zore? Kontaktirajte me!' },
-        'obletnice': { title: 'Obletnice', text: 'Vsak velik mejnik si zasluži pravo proslavo. Ne glede na to, ali obeležujete, društveni jubilej ali osebni praznik – poskrbim za glasbeno podlago, ki bo povezala preteklost s tisto pravo energijo sedanjega trenutka. Naj bo vaš jubilej dogodek, ki ostane v ponos!' },
+        'poroke': { title: 'Nepozabne Poroke', text: 'Vaš dan. Vajina glasba - moja strast. Ustvaril bom vzdušje, ki poveže vse generacije in napolni plesišče z energijo. Z mano bo vajina poročna zabava dogodek, poln veselja in nepozabnih spominov. Pripravljeni na ples do zore? Kontaktirajte me!' },
+        'obletnice': { title: 'Obletnice', text: 'Vsak velik mejnik si zasluži pravo proslavo. Ne glede na to, ali obeležujete društveni jubilej ali osebni praznik – poskrbim za glasbeno podlago, ki bo povezala preteklost s tisto pravo energijo sedanjega trenutka. Naj bo vaš jubilej dogodek, ki ostane v ponos!' },
         'rojstni_dnevi': { title: 'Rojstni Dnevi', text: 'Pozabite na povprečne zabave. Ne glede na to, ali gre za okroglo številko ali sproščen večer, prinesem energijo, ki bo premaknila vse goste. Glasba po vašem okusu in vrhunska atmosfera zagotovljena!' },
         'poslovni': { title: 'Poslovni Dogodki', text: 'Dvignite nivo vašega dogodka. Od elegantne ambientalne podlage do sproščenega druženja (teambuilding) ali nore zabave po uradnem delu. Profesionalen pristop, vrhunska tehnika in prava glasbena selekcija.' },
         'maturantski_plesi': { title: 'Valete & Maturantski Plesi', text: 'Najboljša zabava za zaključek najlepših let! Poskrbim za najnovejše hite, svetlobne efekte, meglo in neustavljivo energijo, ki bo poskrbela, da se bo o vašem plesu govorilo še celo naslednje šolsko leto.' }
@@ -1704,18 +1589,17 @@ function closeRequests() {
 const scheduleData = [
     // 0: Nedelja
     [ { start: 0, end: 6, name: "🎧 WEEKEND PARTY 💥 MIXI 🎧", img: "slika5.png" },
-      { start: 20, end: 22, name: "♥️ NEDELJSKI ꨄ︎ VEČER ♥️ <span class='dj-name-highlight'>- DJ K-BOOST</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "slika3.png" } ],
+      { start: 20, end: 22, name: "♥️ NEDELJSKI ꨄ︎ VEČER ♥️ <span class='live-badge-inline'>V ŽIVO</span>", img: "slika3.png" } ],
     // 1: Ponedeljek
-    [ { start: 20, end: 22, name: "🎸 YUGO ROCK ZABAVA 🎸 <span class='dj-name-highlight'>- DJ MAREX</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "Yugo Rock Zabava_2.png" } ],
+    [],
     // 2: Torek
-    [ { start: 20, end: 22, name: "🪗 DOMAČI MEH 🪗 <span class='dj-name-highlight'>- DJ MATJAŽ</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "domaci_meh.png" } ],
+    [ { start: 20, end: 22, name: "🪗 DOMAČI MEH 🪗 <span class='live-badge-inline'>V ŽIVO</span>", img: "domaci_meh.png" } ],
     // 3: Sreda
-    [ { start: 20, end: 22, name: "🎶 BALKAN ZABAVA 🎶 <span class='dj-name-highlight'>- DJ MAREX</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "balkan.png" } ],
+    [],
     // 4: Četrtek
-    [ { start: 20, end: 22, name: "🔊 BOUNCE & DONK PARTY 🔊 <span class='dj-name-highlight'>- DJ K-BOOST</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "bounce_logo.png" } ],
+    [ { start: 20, end: 22, name: "🔊 BOUNCE & DONK PARTY 🔊 <span class='live-badge-inline'>V ŽIVO</span>", img: "bounce_logo.png" } ],
     // 5: Petek
-    [ { start: 20, end: 22, name: "⚡ ELEKTRONSKI VEČER ⚡ <span class='dj-name-highlight'>- DJ GEORGIO DEE</span> <span class='live-badge-inline'>V ŽIVO</span>", img: "elektronska.png" },
-      { start: 22, end: 24, name: "🎧 WEEKEND PARTY 💥 MIXI 🎧", img: "slika5.png" } ],
+    [ { start: 22, end: 24, name: "🎧 WEEKEND PARTY 💥 MIXI 🎧", img: "slika5.png" } ],
     // 6: Sobota
     [ { start: 0, end: 6, name: "🎧 WEEKEND PARTY 💥 MIXI 🎧", img: "slika5.png" },
       { start: 22, end: 24, name: "🎧 WEEKEND PARTY 💥 MIXI 🎧", img: "slika5.png" } ]
